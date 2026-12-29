@@ -1,0 +1,21 @@
+# Work sessions and real intake documents stay outside version control.
+*.shouqi
+*.xls
+*.xlsm
+*.xlsx
+*.tsv
+*.csv
+*.txt
+*.json
+!src/locale/*.json
+~$*
+!Excel练习/东区.xlsx
+!Excel练习/西区.xlsx
+!Excel练习/西区修订.xlsx
+!虚构来稿/01-东区首稿.csv
+!虚构来稿/02-西区首稿.csv
+!虚构来稿/03-西区修订.csv
+!虚构来稿/04-西区异名列.csv
+node_modules/
+.DS_Store
+Thumbs.db
